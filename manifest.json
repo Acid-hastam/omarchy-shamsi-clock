@@ -15,7 +15,6 @@
     "displayName": "Shamsi Clock",
     "description": "Dual Gregorian and Iranian Shamsi (Solar Hijri) clock and calendar popup with Finglish labels",
     "category": "Time",
-    "allowMultiple": false,
-    "defaultSection": "center"
+    "allowMultiple": false
   }
 }
