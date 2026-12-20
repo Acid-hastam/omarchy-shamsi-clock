@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.acid-hastam.shamsi-clock",
+  "name": "Shamsi Clock",
+  "version": "1.0.0",
+  "author": "Acid-hastam",
+  "description": "Dual Gregorian and Iranian Shamsi (Solar Hijri) clock and calendar popup with Finglish labels",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Shamsi Clock",
+    "description": "Dual Gregorian and Iranian Shamsi (Solar Hijri) clock and calendar popup with Finglish labels",
+    "category": "Time",
+    "allowMultiple": false,
+    "defaultSection": "center"
+  }
+}

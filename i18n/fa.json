@@ -1,0 +1,9 @@
+{
+  "calendar.gregorian": "Miladi",
+  "calendar.shamsi": "Shamsi",
+  "calendar.switchToShamsi": "Raftan be taghvim Shamsi (C)",
+  "calendar.switchToGregorian": "Raftan be taghvim Miladi (C)",
+  "calendar.shamsiYearProgress": "Sale Shamsi %1 — %2% gozashte",
+  "calendar.startWeeksOn": "Shoroo hafte az %1",
+  "calendar.toggleDualDates": "Namayesh tarikh dovom (D)"
+}
